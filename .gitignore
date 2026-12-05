@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+*.o
+*.out
+*.exe
+a.out
+__pycache__/
+.vscode/
+.DS_Store
+EOF
