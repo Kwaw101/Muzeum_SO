@@ -18,7 +18,6 @@
 #define BIN_ZWIEDZAJACY_PATH        "./bin/zwiedzajacy"
 #define BIN_GENERATOR_PATH          "./bin/generator"
 
-
 #define DOMYSLNA_POJEMNOSC_N        50
 #define LICZBA_KAS_K                2
 #define LICZBA_BRAMEK_KONTROLI      2
@@ -46,7 +45,6 @@
 #define MINUTY_OPUSZCZANIA_SAL      30
 
 #define SKALA_MINUTY_US             100000
-
 
 #define BAGAZ_MAX_DLUGOSC_CM        55
 #define BAGAZ_MAX_SZEROKOSC_CM      35
