@@ -8,10 +8,10 @@
 typedef enum {
     DZIEN_NIEDZIELA = 0,
     DZIEN_PONIEDZIALEK = 1,
-    DZIEN_WTOREK = 2,       /* Muzeum zamknięte */
-    DZIEN_SRODA = 3,        /* Nokturn do 21:00 */
+    DZIEN_WTOREK = 2,       // Muzeum zamknięte
+    DZIEN_SRODA = 3,        // Nokturn do 21:00
     DZIEN_CZWARTEK = 4,
-    DZIEN_PIATEK = 5,       /* Nokturn do 21:00 + darmowe 1. piątki 18:00-21:45 */
+    DZIEN_PIATEK = 5,       // Nokturn do 21:00 + darmowe 1. piątki 18:00-21:45
     DZIEN_SOBOTA = 6
 } DzienTygodnia;
 
