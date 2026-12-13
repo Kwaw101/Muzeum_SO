@@ -14,7 +14,7 @@
 #define LOG_RAPORT_KASY_PATH        "logs/raport_kasy.txt"
 
 #define BIN_KASJER_PATH             "./bin/kasjer"
-#define BIN_PRACOWNIK_TECH_PATH     "./bin/pracownik_tech"
+#define BIN_TECHNICZNY_PATH         "./bin/techniczny"
 #define BIN_ZWIEDZAJACY_PATH        "./bin/zwiedzajacy"
 #define BIN_GENERATOR_PATH          "./bin/generator"
 
