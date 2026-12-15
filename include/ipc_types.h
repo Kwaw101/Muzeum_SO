@@ -67,7 +67,7 @@ typedef struct {
     bool symulacja_aktywna;
     pid_t pid_dyrektora;
     pid_t pid_kasjera;
-    pid_t pid_pracownika_tech;
+    pid_t pid_technicznego;
 
     int pojemnosc_max_N;
     int osoby_w_srodku;
