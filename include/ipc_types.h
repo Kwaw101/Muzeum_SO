@@ -114,7 +114,7 @@ typedef enum {
 } TypKomunikatu;
 
 typedef struct {
-    long type; 
+    long mtype; 
     pid_t pid_zwiedzajacego;
     pid_t pid_opiekuna;
     int liczba_osob;
@@ -129,7 +129,7 @@ typedef struct {
 } KomunikatKasa;
 
 typedef struct {
-    long type;
+    long mtype;
     pid_t pid_zwiedzajacego;
     bool czy_wszedl;
     bool czy_wyszedl;
