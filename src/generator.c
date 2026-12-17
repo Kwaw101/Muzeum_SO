@@ -18,7 +18,7 @@ static void obsluga_zakonczenia(int sig) {
 
 int main() {
     // Ustawienie obsługi sygnału SIGINT
-    struct sigaction sa;
+    struct sigaction sa = {0};
     sa.sa_handler = obsluga_zakonczenia;
     sigaction(SIGTERM, &sa, NULL);
     sigaction(SIGINT, &sa, NULL);
@@ -34,15 +34,19 @@ int main() {
     while(generator_running && shm->symulacja_aktywna) {
         // Odstęp między kolejnymi zwiedzającymi co 2-5 minuty
         int przerwa = (rand() % 4) + 2;
-        usleep(przerwa * SKALA_MINUTY_US);
+        long long czas_us = (long long)przerwa * SKALA_MINUTY_US;
+        struct timespec ts;
+        ts.tv_sec  = czas_us / 1000000;
+        ts.tv_nsec = (czas_us % 1000000) * 1000L;
+        nanosleep(&ts, NULL);
 
         if (!generator_running || !shm->symulacja_aktywna) {
             break;
         }
         // generowanie nowych zwiedzających tylko gdy muzeum jest otwarte
-        semafor_v(SEM_MUTEX_SHM);
-        StatusMuzeum status = shm->status;
         semafor_p(SEM_MUTEX_SHM);
+        StatusMuzeum status = shm->status;
+        semafor_v(SEM_MUTEX_SHM);
         if (status == MUZEUM_OTWARTE) {
         pid_t pid = fork();
         if (pid == 0) {

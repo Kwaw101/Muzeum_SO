@@ -121,14 +121,13 @@ int ipc_podlacz(void) {
         return -1;
     }
 
-    id_sem = semget(klucz_sem, 6, 0600);
+    id_sem = semget(klucz_sem, SEM_COUNT, 0600);
     if (id_sem == -1) {
         perror("Błąd podłączania semaforów");
         return -1;
     }
 
-    id_sem = msgget(klucz_sem, 0600);
-    id_msg_kasa     = msgget(klucz_msg_kasa, 0600);
+    id_msg_kasa = msgget(klucz_msg_kasa, 0600);
     id_msg_kontrola = msgget(klucz_msg_kontrola, 0600);
     id_msg_dyrektor = msgget(klucz_msg_dyrektor, 0600);
 
@@ -163,7 +162,7 @@ int ipc_pobierz_kolejke_kasy(void)             { return id_msg_kasa; }
 int ipc_pobierz_kolejke_kontroli(void)         { return id_msg_kontrola; }
 int ipc_pobierz_kolejke_dyrektora(void)        { return id_msg_dyrektor; }
 
-int semafor_v(SemIndex nr_semafora) {
+int semafor_p(SemIndex nr_semafora) {
     struct sembuf operacja;
     operacja.sem_num = nr_semafora;
     operacja.sem_op  = -1;
@@ -179,7 +178,7 @@ int semafor_v(SemIndex nr_semafora) {
     return 0;
 }
 
-int semafor_p(SemIndex nr_semafora) {
+int semafor_v(SemIndex nr_semafora) {
     struct sembuf operacja;
     operacja.sem_num = nr_semafora;
     operacja.sem_op  = 1;

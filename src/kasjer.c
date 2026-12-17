@@ -79,7 +79,7 @@ static void zakup(StanMuzeumSHM *shm, KomunikatKasa *msg) {
     shm->utarg_pln += msg->kwota_pln;
 }
 int main(void) {
-    struct sigaction sa;
+    struct sigaction sa = {0};
     sa.sa_handler = zakoncz;
     sigaction(SIGINT, &sa, NULL);
     sigaction(SIGTERM, &sa, NULL);
@@ -97,7 +97,7 @@ int main(void) {
 
     KomunikatKasa msg;
     while(dzialaj && shm->symulacja_aktywna) {
-        ssize_t odebrano = msgrcv(kolejka_kasy, &msg, sizeof(KomunikatKasa) - sizeof(long), 0, 0);
+        ssize_t odebrano = msgrcv(kolejka_kasy, &msg, sizeof(KomunikatKasa) - sizeof(long), -2, 0);
         if (odebrano == -1) {
             if (errno == EINTR) {
                 continue; // Przerwanie przez sygnał
@@ -105,10 +105,10 @@ int main(void) {
             break;
         }
 
-        semafor_v(SEM_MUTEX_SHM);
+        semafor_p(SEM_MUTEX_SHM);
 
         if (msg.mtype == MSG_KASA_ZAKUP_REQ) {
-            rozpatrz_zakup(shm, &msg);
+            zakup(shm, &msg);
             if (msg.czy_zaakceptowano) {
                 log_zdarzenie("Wydano bilet dla PID: %d (kwota: %d PLN, liczba osób: %d).",
                               msg.pid_zwiedzajacego, msg.kwota_pln, msg.liczba_osob);
@@ -129,12 +129,12 @@ int main(void) {
             }
         }
 
-        semafor_p(SEM_MUTEX_SHM);
+        semafor_v(SEM_MUTEX_SHM);
         msg.mtype = msg.pid_zwiedzajacego;
         msgsnd(kolejka_kasy, &msg, sizeof(KomunikatKasa) - sizeof(long), 0);
     }
 
-    semafor_v(SEM_MUTEX_SHM);
+    semafor_p(SEM_MUTEX_SHM);
     log_raport_kasy("\t\tRaport kasy:\n"
                     "Sprzedane bilety EOG: %d\n"
                     "Sprzedane bilety poza EOG: %d\n"
@@ -151,6 +151,7 @@ int main(void) {
                     shm->utarg_pln,
                     shm->odrzuceni_w_kasie);
 
+    semafor_v(SEM_MUTEX_SHM);
     log_zdarzenie("Zamkniecie kasy.");
     ipc_odlacz();
     exit(EXIT_SUCCESS);    

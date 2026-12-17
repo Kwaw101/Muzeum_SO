@@ -9,16 +9,17 @@
 #include <time.h>
 #include <errno.h>
 #include <sys/msg.h>
+#include <time.h>
 
 // funckja podająca czas zamknięcia muzeum, wykorzystywana do obliczania czasu zwiedzania, jednego zwiedzającego
 static int pobierz_czas_zamkniecia(const StanMuzeumSHM *shm) {
     if (shm->czy_pierwszy_piatek) {
-        return DARMOWY_PIATEK_KONIEC_MIN; /* 21:45 (1305 min) */
+        return DARMOWY_PIATEK_KONIEC_MIN; // 21:45 (1305 min)
     }
     if (shm->dzien_tygodnia == DZIEN_SRODA || shm->dzien_tygodnia == DZIEN_PIATEK) {
-        return GODZINA_ZAMKNIECIA_NOKTURN; /* 21:00 (1260 min) */
+        return GODZINA_ZAMKNIECIA_NOKTURN; // 21:00 (1260 min)
     }
-    return GODZINA_ZAMKNIECIA_ZWYKLA;     /* 18:00 (1080 min) */
+    return GODZINA_ZAMKNIECIA_ZWYKLA;     // 18:00 (1080 min)
 }
 
 int main(void) {
@@ -39,48 +40,84 @@ int main(void) {
         // jeśli osoba ma wejście darmowe, losowanie czy ma rezerwację online
         rezerwacja_online = (rand() % 100) < 85; // 15% szans na brak rezerwacji online
     }
+
+     semafor_p(SEM_MUTEX_SHM);
+    bool otwarte = shm->symulacja_aktywna && (shm->status == MUZEUM_OTWARTE);
+    semafor_v(SEM_MUTEX_SHM);
+
+    if (!otwarte) {
+        log_zdarzenie("Muzeum zamkniete, zwiedzajacy odchodzi (wiek: %d, EOG: %s).",
+                      wiek, czy_eog ? "TAK" : "NIE");
+        ipc_odlacz();
+        return EXIT_SUCCESS;
+    }
+
+    // Zajęcie 1 miejsca z puli N przed kasą (bez trzymania SEM_MUTEX_SHM!)
+    if (semafor_p(SEM_WOLNE_MIEJSCA_N) == -1) {
+        ipc_odlacz();
+        return EXIT_FAILURE;
+    }
+
+    // Ponowne sprawdzenie: muzeum mogło się zamknąć w trakcie czekania
+    semafor_p(SEM_MUTEX_SHM);
+    otwarte = shm->symulacja_aktywna && (shm->status == MUZEUM_OTWARTE);
+    semafor_v(SEM_MUTEX_SHM);
+
+    if (!otwarte) {
+        semafor_v(SEM_WOLNE_MIEJSCA_N);
+        log_zdarzenie("Muzeum zamknelo sie podczas czekania w kolejce przed kasa.");
+        ipc_odlacz();
+        return EXIT_SUCCESS;
+    }
+
+    // Zakup biletu w kasie
     KomunikatKasa msg = {0};
-    msg.type = MSG_KASA_ZAKUP_REQ;
+    msg.mtype = MSG_KASA_ZAKUP_REQ;
     msg.pid_zwiedzajacego = getpid();
-    msg.pid_opiekuna = 0; // brak opiekuna w tym przykładzie
-    msg.liczba_osob = 1; // zakładamy, że zwiedzający przychodzi sam
+    msg.pid_opiekuna = 0; // brak opiekuna w tym etapie
+    msg.liczba_osob = 1;
     msg.wiek = wiek;
     msg.czy_eog = czy_eog;
     msg.ma_rezerwacje_online = rezerwacja_online;
 
     if (msgsnd(kolejka_kasy, &msg, sizeof(KomunikatKasa) - sizeof(long), 0) == -1) {
         perror("Blad wysylania komunikatu do kolejki kasy");
+        semafor_v(SEM_WOLNE_MIEJSCA_N);
         ipc_odlacz();
         return EXIT_FAILURE;
     }
 
-    //oczekiwanie na odpowiedź od kasy
-    while(msgrcv(kolejka_kasy, &msg, sizeof(KomunikatKasa) - sizeof(long), getpid(), 0) == -1) {
+    // Oczekiwanie na odpowiedź od kasy
+    while (msgrcv(kolejka_kasy, &msg, sizeof(KomunikatKasa) - sizeof(long), getpid(), 0) == -1) {
         if (errno != EINTR) {
             perror("Blad odbierania komunikatu z kolejki kasy");
+            semafor_v(SEM_WOLNE_MIEJSCA_N);
             ipc_odlacz();
             return EXIT_FAILURE;
         }
     }
 
-    if (msg.czy_zaakceptowano) {
-        log_zdarzenie("Odejscie od kasy bez biletu, wiek: %d, powód: %d", getpid(), msg.wiek, msg.powod_odrzucenia);
+    if (!msg.czy_zaakceptowano) {
+        semafor_v(SEM_WOLNE_MIEJSCA_N); // Zwrot miejsca — nikt nie wszedł
+        log_zdarzenie("Odejscie od kasy bez biletu (PID: %d, wiek: %d, powod: %d).",
+                      getpid(), msg.wiek, msg.powod_odrzucenia);
         ipc_odlacz();
-        return EXIT_FAILURE;
+        return EXIT_SUCCESS;
     }
 
-    semafor_v(SEM_MUTEX_SHM);
-    shm->osoby_w_srodku++;
-    int liczba_osob = shm->osoby_w_srodku; // liczba osob w środku muzeum po wejściu zwiedzającego
+    // Wejście (miejsce na semaforze SEM_WOLNE_MIEJSCA_N jest już zajęte)
     semafor_p(SEM_MUTEX_SHM);
+    shm->osoby_w_srodku++;
+    int liczba_osob = shm->osoby_w_srodku;
+    semafor_v(SEM_MUTEX_SHM);
 
     log_zdarzenie("Wejście do muzeum (wiek: %d, EOG: %s). Liczba osób w srodku: %d/%d.", 
         wiek, czy_eog ? "TAK" : "NIE", liczba_osob, shm->pojemnosc_max_N);
     
-        semafor_v(SEM_MUTEX_SHM);
+    semafor_p(SEM_MUTEX_SHM);
     int obecny_czas = shm->minuta_dnia;
     int czas_zamkniecia = pobierz_czas_zamkniecia(shm);
-    semafor_p(SEM_MUTEX_SHM);
+    semafor_v(SEM_MUTEX_SHM);
 
     int min_czas = 1000000 / SKALA_MINUTY_US; // minimalny czas zwiedzania w minutach (1 sekunda w skali symulacji)
     if (min_czas < 1) min_czas = 1;
@@ -93,9 +130,12 @@ int main(void) {
         czas_zwiedzania = (rand() % (max_czas - min_czas + 1)) + min_czas; // losowy czas zwiedzania w minutach
     }
     for (int i = 0; i < czas_zwiedzania; i++) {
-        usleep(SKALA_MINUTY_US);
+        struct timespec ts;
+        ts.tv_sec = SKALA_MINUTY_US / 1000000;
+        ts.tv_nsec = (SKALA_MINUTY_US % 1000000) * 1000;
+        nanosleep(&ts, NULL);
 
-        /* Jeśli zbliża się zamknięcie lub ogłoszono ewakuację, wychodzimy od razu */
+        // Jeśli zbliża się zamknięcie lub ogłoszono ewakuację, wychodzimy od razu
         if (!shm->symulacja_aktywna ||
             shm->status == MUZEUM_ZAMYKANIE_SAL ||
             shm->status == MUZEUM_ZAMKNIETE ||
@@ -104,13 +144,13 @@ int main(void) {
         }
     }
 
-    /* 5. Wyjście ostateczne z muzeum */
-    semafor_opusc(SEM_MUTEX_SHM);
+    // wyjście z muzeum
+    semafor_p(SEM_MUTEX_SHM);
     shm->osoby_w_srodku--;
     liczba_osob = shm->osoby_w_srodku;
-    semafor_podnies(SEM_MUTEX_SHM);
+    semafor_v(SEM_MUTEX_SHM);
 
-    semafor_podnies(SEM_WOLNE_MIEJSCA_N);
+    semafor_v(SEM_WOLNE_MIEJSCA_N);
 
     log_zdarzenie("Opuszczanie muzeum. Liczba osob w srodku: %d/%d.",
                   liczba_osob, shm->pojemnosc_max_N);

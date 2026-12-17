@@ -13,7 +13,7 @@ int ipc_pobierz_kolejke_kasy(void);
 int ipc_pobierz_kolejke_kontroli(void);
 int ipc_pobierz_kolejke_dyrektora(void);
 
-int semafor_v(SemIndex nr_semafora); // zmniejszanie semafora
-int semafor_p(SemIndex nr_semafora); // zwiększanie semafora
+int semafor_p(SemIndex nr_semafora); // zmniejszanie semafora
+int semafor_v(SemIndex nr_semafora); // zwiększanie semafora
 
 #endif

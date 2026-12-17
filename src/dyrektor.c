@@ -45,13 +45,13 @@ static void kalendarz(StanMuzeumSHM *shm) {
     data.tm_year = shm->rok - 1900;
     data.tm_mon = shm->miesiac - 1;
     data.tm_mday = shm->dzien_miesiaca;
+    data.tm_isdst = -1;
     mktime(&data); // Normalizacja struktury tm (time)
     
     shm->rok = data.tm_year + 1900;
     shm->miesiac = data.tm_mon + 1;
     shm->dzien_miesiaca = data.tm_mday;
     shm->dzien_tygodnia = (DzienTygodnia)data.tm_wday;
-    shm->minuta_dnia = data.tm_hour * 60 + data.tm_min;
     shm->czy_pierwszy_piatek = pierwszy_piatek(shm->miesiac, shm->dzien_miesiaca, shm->dzien_tygodnia);
 }
 
@@ -97,14 +97,14 @@ int main(int argc, char* argv[]) {
     logger_ustaw_role("DYREKTOR");
     StanMuzeumSHM *shm = ipc_pobierz_shm();
 
-    semafor_v(SEM_MUTEX_SHM);
+    semafor_p(SEM_MUTEX_SHM);
     shm->pid_dyrektora = getpid();
     shm->rok = 2026;
     shm->miesiac = 4;
     shm->dzien_miesiaca = 30;
     shm->minuta_dnia = 8 * 60 + 50; // 8:50
     kalendarz(shm);
-    semafor_p(SEM_MUTEX_SHM);
+    semafor_v(SEM_MUTEX_SHM);
 
     log_zdarzenie("Dyrektor uruchamia muzeum z pojemnością %d osób", pojemnosc_n);
    
@@ -113,16 +113,16 @@ int main(int argc, char* argv[]) {
     pid_t pid_techniczny = uruchom_proces(BIN_TECHNICZNY_PATH, "techniczny");
     pid_t pid_generator  = uruchom_proces(BIN_GENERATOR_PATH, "generator");
 
-    semafor_v(SEM_MUTEX_SHM);
+    semafor_p(SEM_MUTEX_SHM);
     shm->pid_kasjera = pid_kasjer;
     shm->pid_technicznego = pid_techniczny;
-    semafor_p(SEM_MUTEX_SHM);
+    semafor_v(SEM_MUTEX_SHM);
 
     // konfiguracja zegara jądra
     int timer_fd = timerfd_create(CLOCK_MONOTONIC, 0);
     if (timer_fd == -1) {
         perror("Blad timerfd_create");
-        ipc_usun_wszystko();
+        ipc_usun();
         return EXIT_FAILURE;
     }
 
@@ -134,7 +134,7 @@ int main(int argc, char* argv[]) {
     if (timerfd_settime(timer_fd, 0, &interwal, NULL) == -1) {
         perror("Blad timerfd_settime");
         close(timer_fd);
-        ipc_usun_wszystko();
+        ipc_usun();
         return EXIT_FAILURE;
     }
 
@@ -148,14 +148,14 @@ int main(int argc, char* argv[]) {
             perror("Blad read timerfd");
             break;
         }
-        semafor_v(SEM_MUTEX_SHM);
+        semafor_p(SEM_MUTEX_SHM);
          for (uint64_t t = 0; t < liczba_taktow; t++) {
             shm->minuta_dnia++;
 
             if (shm->minuta_dnia >= 24 * 60) {
                 shm->minuta_dnia = 0;
                 shm->dzien_miesiaca++;
-                zaktualizuj_kalendarz(shm);
+                kalendarz(shm);
                 log_zdarzenie("Nowy dzien: %02d.%02d.%04d (dzien tyg: %d).",
                               shm->dzien_miesiaca, shm->miesiac, shm->rok, shm->dzien_tygodnia);
             }
@@ -190,16 +190,16 @@ int main(int argc, char* argv[]) {
             }
         }
 
-        semafor_p(SEM_MUTEX_SHM);
+        semafor_v(SEM_MUTEX_SHM);
     }
 
     close(timer_fd);
     log_zdarzenie("Zamykanie symulacji i sprzatanie zasobow IPC...");
 
-    semafor_opusc(SEM_MUTEX_SHM);
+    semafor_p(SEM_MUTEX_SHM);
     shm->symulacja_aktywna = false;
     shm->status = MUZEUM_ZAMKNIETE;
-    semafor_podnies(SEM_MUTEX_SHM);
+    semafor_v(SEM_MUTEX_SHM);
 
     if (pid_generator > 0)  kill(pid_generator, SIGTERM);
     if (pid_kasjer > 0)     kill(pid_kasjer, SIGTERM);
@@ -207,7 +207,7 @@ int main(int argc, char* argv[]) {
 
     while (wait(NULL) > 0) {}
 
-    ipc_usun_wszystko();
+    ipc_usun();
     printf("Symulacja poprawnie zakończona. Zasoby IPC usuniete.\n");
     return EXIT_SUCCESS;
 }
