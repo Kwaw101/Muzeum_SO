@@ -43,3 +43,57 @@ Dostepne bilety z zwrotow: 0
 Utarg PLN: 268
 Odrzuceni w kasie: 0
 
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 2
+Sprzedane bilety poza EOG: 6
+Wydane bilety darmowe: 0
+Zwrocone bilety za bagaz: 0
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 236
+Odrzuceni w kasie: 0
+
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 3
+Sprzedane bilety poza EOG: 4
+Wydane bilety darmowe: 3
+Zwrocone bilety za bagaz: 0
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 194
+Odrzuceni w kasie: 0
+
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 4
+Sprzedane bilety poza EOG: 6
+Wydane bilety darmowe: 1
+Zwrocone bilety za bagaz: 0
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 280
+Odrzuceni w kasie: 0
+
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 1
+Sprzedane bilety poza EOG: 1
+Wydane bilety darmowe: 1
+Zwrocone bilety za bagaz: 0
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 54
+Odrzuceni w kasie: 0
+
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 3
+Sprzedane bilety poza EOG: 0
+Wydane bilety darmowe: 0
+Zwrocone bilety za bagaz: 0
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 66
+Odrzuceni w kasie: 0
+
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 4
+Sprzedane bilety poza EOG: 1
+Wydane bilety darmowe: 2
+Zwrocone bilety za bagaz: 0
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 120
+Odrzuceni w kasie: 2
+

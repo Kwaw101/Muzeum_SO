@@ -41,7 +41,7 @@ int main(void) {
         rezerwacja_online = (rand() % 100) < 85; // 15% szans na brak rezerwacji online
     }
 
-     semafor_p(SEM_MUTEX_SHM);
+    semafor_p(SEM_MUTEX_SHM);
     bool otwarte = shm->symulacja_aktywna && (shm->status == MUZEUM_OTWARTE);
     semafor_v(SEM_MUTEX_SHM);
 
@@ -52,7 +52,7 @@ int main(void) {
         return EXIT_SUCCESS;
     }
 
-    // Zajęcie 1 miejsca z puli N przed kasą (bez trzymania SEM_MUTEX_SHM!)
+    // Zajęcie 1 miejsca z puli N przed kasą
     if (semafor_p(SEM_WOLNE_MIEJSCA_N) == -1) {
         ipc_odlacz();
         return EXIT_FAILURE;
@@ -65,7 +65,7 @@ int main(void) {
 
     if (!otwarte) {
         semafor_v(SEM_WOLNE_MIEJSCA_N);
-        log_zdarzenie("Muzeum zamknelo sie podczas czekania w kolejce przed kasa.");
+        log_zdarzenie("Zamknięto muzeum podczas czekania w kolejce przed kasa.");
         ipc_odlacz();
         return EXIT_SUCCESS;
     }
@@ -99,8 +99,8 @@ int main(void) {
 
     if (!msg.czy_zaakceptowano) {
         semafor_v(SEM_WOLNE_MIEJSCA_N); // Zwrot miejsca — nikt nie wszedł
-        log_zdarzenie("Odejscie od kasy bez biletu (PID: %d, wiek: %d, powod: %d).",
-                      getpid(), msg.wiek, msg.powod_odrzucenia);
+        log_zdarzenie("Odejscie od kasy bez biletu (wiek: %d, powod: %d).",
+                      msg.wiek, msg.powod_odrzucenia);
         ipc_odlacz();
         return EXIT_SUCCESS;
     }
@@ -112,8 +112,7 @@ int main(void) {
     semafor_v(SEM_MUTEX_SHM);
 
     log_zdarzenie("Wejście do muzeum (wiek: %d, EOG: %s). Liczba osób w srodku: %d/%d.", 
-        wiek, czy_eog ? "TAK" : "NIE", liczba_osob, shm->pojemnosc_max_N);
-    
+                   wiek, czy_eog ? "TAK" : "NIE", liczba_osob, shm->pojemnosc_max_N);
     semafor_p(SEM_MUTEX_SHM);
     int obecny_czas = shm->minuta_dnia;
     int czas_zamkniecia = pobierz_czas_zamkniecia(shm);
