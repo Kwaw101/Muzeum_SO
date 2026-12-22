@@ -106,7 +106,8 @@ int main(int argc, char* argv[]) {
     kalendarz(shm);
     semafor_v(SEM_MUTEX_SHM);
 
-    log_zdarzenie("Dyrektor uruchamia muzeum z pojemnością %d osób", pojemnosc_n);
+    log_zdarzenie("Dyrektor uruchamia muzeum (%d.%d.%d) z pojemnością %d osób", 
+        shm->dzien_miesiaca, shm->miesiac, shm->rok,pojemnosc_n);
    
     // Uruchomienie procesów kasjera, technicznego i generatora zwiedzających
     pid_t pid_kasjer = uruchom_proces(BIN_KASJER_PATH, "kasjer");

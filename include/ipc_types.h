@@ -110,7 +110,9 @@ typedef enum {
     MSG_KASA_ZAKUP_REQ = 1,
     MSG_KASA_ZWROT_REQ = 2,
     MSG_KONTROLA_RAPORT = 3,
-    MSG_DYREKTOR_EWAKUACJA_OK = 4
+    MSG_DYREKTOR_EWAKUACJA_OK = 4,
+    MSG_KONTROLA_ZWOLNIJ = 5,
+    MSG_KONTROLA_REQ = 6
 } TypKomunikatu;
 
 typedef struct {
@@ -131,6 +133,13 @@ typedef struct {
 typedef struct {
     long mtype;
     pid_t pid_zwiedzajacego;
+    int nr_bramki;                 // -1 gdy brak przydziału (np. zamknięcie podczas czekania)
+    int liczba_osob;               // 1 (sam) lub 2 (rodzic + dziecko < 10 lat)
+    Plec plec;
+    int bagaz_dlugosc_cm;
+    int bagaz_szerokosc_cm;
+    int bagaz_wysokosc_cm;
+    bool czy_zaakceptowano;
     bool czy_wszedl;
     bool czy_wyszedl;
     PowodOdrzucenia powod_odrzucenia;

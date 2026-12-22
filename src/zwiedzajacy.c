@@ -41,6 +41,27 @@ int main(void) {
         rezerwacja_online = (rand() % 100) < 85; // 15% szans na brak rezerwacji online
     }
 
+    // losowanie czy zwiedzajacy ma bagaż i jego wymiary
+    int bagaz_dl = 0, bagaz_sz = 0, bagaz_wys = 0;
+    bool ma_bagaz = (rand() % 100) < PROCENT_Z_BAGAZEM;
+
+    if (ma_bagaz) {
+        bagaz_dl  = 20 + (rand() % (BAGAZ_MAX_DLUGOSC_CM - 19));   /* 20..55 */
+        bagaz_sz  = 15 + (rand() % (BAGAZ_MAX_SZEROKOSC_CM - 14)); /* 15..35 */
+        bagaz_wys = 10 + (rand() % (BAGAZ_MAX_WYSOKOSC_CM - 9));   /* 10..20 */
+
+        if ((rand() % 100) < PROCENT_BAGAZ_ZA_DUZY) {
+            int ktory = rand() % 3;
+            if (ktory == 0) {
+                bagaz_dl  = BAGAZ_MAX_DLUGOSC_CM + 1 + (rand() % 15);
+            } else if (ktory == 1) {
+                bagaz_sz  = BAGAZ_MAX_SZEROKOSC_CM + 1 + (rand() % 10);
+            } else {
+                bagaz_wys = BAGAZ_MAX_WYSOKOSC_CM + 1 + (rand() % 10);
+            }
+        }
+    }
+
     semafor_p(SEM_MUTEX_SHM);
     bool otwarte = shm->symulacja_aktywna && (shm->status == MUZEUM_OTWARTE);
     semafor_v(SEM_MUTEX_SHM);

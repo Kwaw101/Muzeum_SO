@@ -16,4 +16,7 @@ int ipc_pobierz_kolejke_dyrektora(void);
 int semafor_p(SemIndex nr_semafora); // zmniejszanie semafora
 int semafor_v(SemIndex nr_semafora); // zwiększanie semafora
 
+int semafor_p_ile(SemIndex nr_semafora, int ile); // zmniejszanie semafora gdy wchodzi więcej niż 1 osoba (np. rodzic + dziecko)
+int semafor_v_ile(SemIndex nr_semafora, int ile); // zwiekszanie semafora gdy wychodzi więcej niż 1 osoba (np. rodzic + dziecko)
+
 #endif

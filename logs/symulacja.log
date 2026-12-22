@@ -881,3 +881,1658 @@
 [00:00][DYREKTOR    ][PID 144440] Nowy dzien: 01.05.2026 (dzien tyg: 5).
 [03:24][DYREKTOR    ][PID 144440] Zamykanie symulacji i sprzatanie zasobow IPC...
 [03:24][KASJER      ][PID 144441] Zamkniecie kasy.
+[08:50][DYREKTOR    ][PID 175887] Dyrektor uruchamia muzeum z pojemnością 3 osób
+[08:50][KASJER      ][PID 175888] Otwarcie kasy.
+[09:00][DYREKTOR    ][PID 175887] Otwieramy muzeum dla zwiedzajacych!
+[09:02][KASJER      ][PID 175888] Wydano bilet dla PID: 175891 (kwota: 22 PLN, liczba osób: 1).
+[09:02][ZWIEDZAJACY ][PID 175891] Wejście do muzeum (wiek: 70, EOG: TAK). Liczba osób w srodku: 1/3.
+[09:05][KASJER      ][PID 175888] Wydano bilet dla PID: 175892 (kwota: 22 PLN, liczba osób: 1).
+[09:05][ZWIEDZAJACY ][PID 175892] Wejście do muzeum (wiek: 48, EOG: TAK). Liczba osób w srodku: 2/3.
+[09:07][KASJER      ][PID 175888] Wydano bilet dla PID: 175893 (kwota: 32 PLN, liczba osób: 1).
+[09:07][ZWIEDZAJACY ][PID 175893] Wejście do muzeum (wiek: 20, EOG: NIE). Liczba osób w srodku: 3/3.
+[10:35][ZWIEDZAJACY ][PID 175892] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[10:35][KASJER      ][PID 175888] Wydano bilet dla PID: 175894 (kwota: 0 PLN, liczba osób: 1).
+[10:35][ZWIEDZAJACY ][PID 175894] Wejście do muzeum (wiek: 13, EOG: TAK). Liczba osób w srodku: 3/3.
+[11:35][ZWIEDZAJACY ][PID 175891] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[11:35][KASJER      ][PID 175888] Wydano bilet dla PID: 175895 (kwota: 22 PLN, liczba osób: 1).
+[11:35][ZWIEDZAJACY ][PID 175895] Wejście do muzeum (wiek: 92, EOG: TAK). Liczba osób w srodku: 3/3.
+[13:58][ZWIEDZAJACY ][PID 175895] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[13:58][KASJER      ][PID 175888] Wydano bilet dla PID: 175896 (kwota: 22 PLN, liczba osób: 1).
+[13:58][ZWIEDZAJACY ][PID 175896] Wejście do muzeum (wiek: 71, EOG: TAK). Liczba osób w srodku: 3/3.
+[14:47][ZWIEDZAJACY ][PID 175893] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[14:47][KASJER      ][PID 175888] Wydano bilet dla PID: 175897 (kwota: 22 PLN, liczba osób: 1).
+[14:47][ZWIEDZAJACY ][PID 175897] Wejście do muzeum (wiek: 71, EOG: TAK). Liczba osób w srodku: 3/3.
+[15:38][ZWIEDZAJACY ][PID 175897] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:38][KASJER      ][PID 175888] Wydano bilet dla PID: 175898 (kwota: 32 PLN, liczba osób: 1).
+[15:38][ZWIEDZAJACY ][PID 175898] Wejście do muzeum (wiek: 61, EOG: NIE). Liczba osób w srodku: 3/3.
+[16:05][ZWIEDZAJACY ][PID 175894] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:05][KASJER      ][PID 175888] Wydano bilet dla PID: 175899 (kwota: 32 PLN, liczba osób: 1).
+[16:05][ZWIEDZAJACY ][PID 175899] Wejście do muzeum (wiek: 31, EOG: NIE). Liczba osób w srodku: 3/3.
+[16:34][ZWIEDZAJACY ][PID 175899] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:34][KASJER      ][PID 175888] Wydano bilet dla PID: 175900 (kwota: 32 PLN, liczba osób: 1).
+[16:34][ZWIEDZAJACY ][PID 175900] Wejście do muzeum (wiek: 51, EOG: NIE). Liczba osób w srodku: 3/3.
+[16:48][ZWIEDZAJACY ][PID 175896] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:48][KASJER      ][PID 175888] Wydano bilet dla PID: 175901 (kwota: 22 PLN, liczba osób: 1).
+[16:48][ZWIEDZAJACY ][PID 175901] Wejście do muzeum (wiek: 79, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:21][ZWIEDZAJACY ][PID 175898] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:21][KASJER      ][PID 175888] Wydano bilet dla PID: 175902 (kwota: 22 PLN, liczba osób: 1).
+[17:21][ZWIEDZAJACY ][PID 175902] Wejście do muzeum (wiek: 61, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:30][DYREKTOR    ][PID 175887] 30 minut do zamkniecia - opuszczanie sal.
+[17:30][ZWIEDZAJACY ][PID 175900] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:30][ZWIEDZAJACY ][PID 175903] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175904] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175905] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175901] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[17:30][ZWIEDZAJACY ][PID 175906] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175907] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175908] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175909] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175910] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175911] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175913] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175912] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175915] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175902] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[17:30][ZWIEDZAJACY ][PID 175914] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175918] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175919] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175917] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175916] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175920] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175922] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175921] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175923] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175924] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175926] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175925] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175928] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175927] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175929] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175930] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175931] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175932] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175933] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175934] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175935] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175936] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175938] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175937] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175939] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175940] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175943] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175941] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175942] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175944] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175946] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175945] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175947] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175948] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175949] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175950] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175951] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175952] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175954] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175953] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175955] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175961] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175960] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175962] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175965] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175964] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175963] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175966] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175967] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175968] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175971] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175970] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175973] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175972] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175969] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175977] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175974] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175975] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175979] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175978] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175980] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175981] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175982] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175983] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175984] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175985] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175987] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175988] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175989] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175990] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175992] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175995] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175996] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175998] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175997] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175993] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 175999] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176000] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176003] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176001] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176002] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176004] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176005] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176007] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176006] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176008] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176010] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176011] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176009] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176012] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176013] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176014] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176017] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176015] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176019] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176018] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176016] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176020] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176021] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176022] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176023] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176024] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176025] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176026] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176027] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176028] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176030] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176031] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176032] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176029] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176033] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176034] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176035] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176037] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176036] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176038] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176039] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176040] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176041] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176042] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176043] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176045] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176046] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176044] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176047] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176051] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176050] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176052] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176048] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[18:00][DYREKTOR    ][PID 175887] Koniec godzin otwarcia - zamknięcie muzeum.
+[18:48][DYREKTOR    ][PID 175887] Zamykanie symulacji i sprzatanie zasobow IPC...
+[18:48][KASJER      ][PID 175888] Zamkniecie kasy.
+[08:50][DYREKTOR    ][PID 176149] Dyrektor uruchamia muzeum z pojemnością 3 osób
+[08:50][KASJER      ][PID 176150] Otwarcie kasy.
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:02][KASJER      ][PID 176150] Wydano bilet dla PID: 176153 (kwota: 22 PLN, liczba osób: 1).
+[09:02][ZWIEDZAJACY ][PID 176153] Wejście do muzeum (wiek: 79, EOG: TAK). Liczba osób w srodku: 1/3.
+[09:04][KASJER      ][PID 176150] Wydano bilet dla PID: 176154 (kwota: 32 PLN, liczba osób: 1).
+[09:04][ZWIEDZAJACY ][PID 176154] Wejście do muzeum (wiek: 66, EOG: NIE). Liczba osób w srodku: 2/3.
+[09:09][KASJER      ][PID 176150] Wydano bilet dla PID: 176155 (kwota: 32 PLN, liczba osób: 1).
+[09:09][ZWIEDZAJACY ][PID 176155] Wejście do muzeum (wiek: 66, EOG: NIE). Liczba osób w srodku: 3/3.
+[11:40][ZWIEDZAJACY ][PID 176153] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[11:40][KASJER      ][PID 176150] Wydano bilet dla PID: 176156 (kwota: 0 PLN, liczba osób: 1).
+[11:40][ZWIEDZAJACY ][PID 176156] Wejście do muzeum (wiek: 21, EOG: TAK). Liczba osób w srodku: 3/3.
+[11:59][ZWIEDZAJACY ][PID 176154] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[11:59][KASJER      ][PID 176150] Wydano bilet dla PID: 176157 (kwota: 22 PLN, liczba osób: 1).
+[11:59][ZWIEDZAJACY ][PID 176157] Wejście do muzeum (wiek: 35, EOG: TAK). Liczba osób w srodku: 3/3.
+[12:09][ZWIEDZAJACY ][PID 176157] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[12:09][KASJER      ][PID 176150] Wydano bilet dla PID: 176158 (kwota: 22 PLN, liczba osób: 1).
+[12:09][ZWIEDZAJACY ][PID 176158] Wejście do muzeum (wiek: 69, EOG: TAK). Liczba osób w srodku: 3/3.
+[12:46][ZWIEDZAJACY ][PID 176156] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[12:46][KASJER      ][PID 176150] Wydano bilet dla PID: 176159 (kwota: 22 PLN, liczba osób: 1).
+[12:46][ZWIEDZAJACY ][PID 176159] Wejście do muzeum (wiek: 69, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:43][ZWIEDZAJACY ][PID 176155] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:43][KASJER      ][PID 176150] Wydano bilet dla PID: 176161 (kwota: 22 PLN, liczba osób: 1).
+[16:43][ZWIEDZAJACY ][PID 176161] Wejście do muzeum (wiek: 32, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:14][ZWIEDZAJACY ][PID 176161] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:14][KASJER      ][PID 176150] Wydano bilet dla PID: 176162 (kwota: 32 PLN, liczba osób: 1).
+[17:14][ZWIEDZAJACY ][PID 176162] Wejście do muzeum (wiek: 74, EOG: NIE). Liczba osób w srodku: 3/3.
+[17:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[17:30][ZWIEDZAJACY ][PID 176159] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:30][ZWIEDZAJACY ][PID 176163] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176164] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176165] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176162] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[17:30][ZWIEDZAJACY ][PID 176158] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[17:30][ZWIEDZAJACY ][PID 176166] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176167] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176169] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176171] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176168] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176170] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176173] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176174] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176172] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176175] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176176] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176177] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176178] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176179] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176180] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176181] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176182] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176183] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176184] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176185] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176186] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176187] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176188] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176189] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176190] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176191] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176192] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176193] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176194] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176196] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176197] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176195] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176198] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176199] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176201] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176200] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176203] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176202] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176204] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176205] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176206] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176212] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176213] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176215] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176214] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176207] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176216] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176223] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176219] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176217] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176224] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176225] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176230] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176231] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176232] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176233] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176238] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176239] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176240] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176241] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176243] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176244] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176245] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176242] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176246] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176247] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176248] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176249] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176251] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176250] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176254] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176252] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176259] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176257] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176255] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176260] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176261] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176263] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176262] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176264] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176266] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176267] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176265] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176269] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176268] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176270] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176271] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176272] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176273] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176274] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176276] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176275] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176277] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176278] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176279] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176280] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176281] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176283] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176285] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176284] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176286] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176287] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176288] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176289] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176290] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176291] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176292] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176293] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176294] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176296] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176295] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176298] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176297] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176299] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176301] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176300] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176302] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176303] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176304] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176305] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176306] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176307] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176308] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176309] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176310] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176311] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176312] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176313] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176314] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176315] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176316] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176317] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176318] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[18:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 01.05.2026 (dzien tyg: 5).
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 02.05.2026 (dzien tyg: 6).
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:00][KASJER      ][PID 176150] Wydano bilet dla PID: 176421 (kwota: 22 PLN, liczba osób: 1).
+[09:00][ZWIEDZAJACY ][PID 176421] Wejście do muzeum (wiek: 59, EOG: TAK). Liczba osób w srodku: 1/3.
+[09:02][KASJER      ][PID 176150] Wydano bilet dla PID: 176422 (kwota: 22 PLN, liczba osób: 1).
+[09:02][ZWIEDZAJACY ][PID 176422] Wejście do muzeum (wiek: 66, EOG: TAK). Liczba osób w srodku: 2/3.
+[09:07][KASJER      ][PID 176150] Wydano bilet dla PID: 176424 (kwota: 0 PLN, liczba osób: 1).
+[09:07][ZWIEDZAJACY ][PID 176424] Wejście do muzeum (wiek: 22, EOG: TAK). Liczba osób w srodku: 3/3.
+[12:02][ZWIEDZAJACY ][PID 176421] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[12:02][KASJER      ][PID 176150] Wydano bilet dla PID: 176426 (kwota: 32 PLN, liczba osób: 1).
+[12:02][ZWIEDZAJACY ][PID 176426] Wejście do muzeum (wiek: 100, EOG: NIE). Liczba osób w srodku: 3/3.
+[13:39][ZWIEDZAJACY ][PID 176424] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[13:39][KASJER      ][PID 176150] Wydano bilet dla PID: 176427 (kwota: 0 PLN, liczba osób: 1).
+[13:39][ZWIEDZAJACY ][PID 176427] Wejście do muzeum (wiek: 22, EOG: TAK). Liczba osób w srodku: 3/3.
+[13:47][ZWIEDZAJACY ][PID 176422] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[13:47][KASJER      ][PID 176150] Wydano bilet dla PID: 176428 (kwota: 22 PLN, liczba osób: 1).
+[13:47][ZWIEDZAJACY ][PID 176428] Wejście do muzeum (wiek: 81, EOG: TAK). Liczba osób w srodku: 3/3.
+[14:36][ZWIEDZAJACY ][PID 176428] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[14:36][KASJER      ][PID 176150] Wydano bilet dla PID: 176429 (kwota: 32 PLN, liczba osób: 1).
+[14:36][ZWIEDZAJACY ][PID 176429] Wejście do muzeum (wiek: 49, EOG: NIE). Liczba osób w srodku: 3/3.
+[15:42][ZWIEDZAJACY ][PID 176427] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:42][KASJER      ][PID 176150] Wydano bilet dla PID: 176430 (kwota: 22 PLN, liczba osób: 1).
+[15:42][ZWIEDZAJACY ][PID 176430] Wejście do muzeum (wiek: 79, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:28][ZWIEDZAJACY ][PID 176429] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:28][KASJER      ][PID 176150] Wydano bilet dla PID: 176431 (kwota: 32 PLN, liczba osób: 1).
+[16:28][ZWIEDZAJACY ][PID 176431] Wejście do muzeum (wiek: 66, EOG: NIE). Liczba osób w srodku: 3/3.
+[16:29][ZWIEDZAJACY ][PID 176426] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:29][KASJER      ][PID 176150] Wydano bilet dla PID: 176432 (kwota: 22 PLN, liczba osób: 1).
+[16:29][ZWIEDZAJACY ][PID 176432] Wejście do muzeum (wiek: 77, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:38][ZWIEDZAJACY ][PID 176431] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:38][KASJER      ][PID 176150] Wydano bilet dla PID: 176433 (kwota: 0 PLN, liczba osób: 1).
+[16:38][ZWIEDZAJACY ][PID 176433] Wejście do muzeum (wiek: 23, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:56][ZWIEDZAJACY ][PID 176430] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:56][KASJER      ][PID 176150] Wydano bilet dla PID: 176434 (kwota: 32 PLN, liczba osób: 1).
+[16:56][ZWIEDZAJACY ][PID 176434] Wejście do muzeum (wiek: 43, EOG: NIE). Liczba osób w srodku: 3/3.
+[17:13][ZWIEDZAJACY ][PID 176433] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:13][KASJER      ][PID 176150] Wydano bilet dla PID: 176435 (kwota: 22 PLN, liczba osób: 1).
+[17:13][ZWIEDZAJACY ][PID 176435] Wejście do muzeum (wiek: 83, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[17:30][ZWIEDZAJACY ][PID 176432] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:30][ZWIEDZAJACY ][PID 176435] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[17:30][ZWIEDZAJACY ][PID 176436] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176437] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176434] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[17:30][ZWIEDZAJACY ][PID 176438] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176439] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176441] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176442] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176440] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176444] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176446] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176445] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176443] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176449] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176447] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176448] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176450] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176451] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176453] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176452] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176454] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176455] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176456] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176458] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176457] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176459] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176460] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176461] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176462] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176464] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176465] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176463] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176468] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176466] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176467] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176469] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176470] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176472] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176473] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176474] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176475] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176471] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176476] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176478] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176479] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176477] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176480] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176481] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176482] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176483] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176484] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176485] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176486] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176487] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176488] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176490] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176489] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176491] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176492] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176494] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176493] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176495] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176496] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176497] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176498] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176499] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176500] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176501] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176502] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176503] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176504] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176505] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176506] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176507] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176508] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176509] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176510] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176511] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176512] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176513] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176514] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176515] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176516] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176517] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176518] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176519] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176520] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176521] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176522] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176523] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176524] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176525] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176527] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176528] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176533] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176534] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176535] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176536] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176526] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176537] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176538] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176539] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176540] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176544] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176546] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176551] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176560] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176558] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176563] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176562] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176566] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176568] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176570] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176569] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176571] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176572] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176573] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176574] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176585] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176586] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176589] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176590] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176591] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176592] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176593] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176594] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176595] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176596] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176597] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176599] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176598] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176605] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176607] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[18:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 03.05.2026 (dzien tyg: 0).
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:00][KASJER      ][PID 176150] Wydano bilet dla PID: 176623 (kwota: 32 PLN, liczba osób: 1).
+[09:00][ZWIEDZAJACY ][PID 176623] Wejście do muzeum (wiek: 28, EOG: NIE). Liczba osób w srodku: 1/3.
+[09:03][KASJER      ][PID 176150] Wydano bilet dla PID: 176624 (kwota: 22 PLN, liczba osób: 1).
+[09:03][ZWIEDZAJACY ][PID 176624] Wejście do muzeum (wiek: 27, EOG: TAK). Liczba osób w srodku: 2/3.
+[09:08][KASJER      ][PID 176150] Wydano bilet dla PID: 176625 (kwota: 22 PLN, liczba osób: 1).
+[09:08][ZWIEDZAJACY ][PID 176625] Wejście do muzeum (wiek: 27, EOG: TAK). Liczba osób w srodku: 3/3.
+[09:23][ZWIEDZAJACY ][PID 176624] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[09:23][KASJER      ][PID 176150] Wydano bilet dla PID: 176626 (kwota: 22 PLN, liczba osób: 1).
+[09:23][ZWIEDZAJACY ][PID 176626] Wejście do muzeum (wiek: 79, EOG: TAK). Liczba osób w srodku: 3/3.
+[13:41][ZWIEDZAJACY ][PID 176623] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[13:41][KASJER      ][PID 176150] Wydano bilet dla PID: 176627 (kwota: 0 PLN, liczba osób: 1).
+[13:41][ZWIEDZAJACY ][PID 176627] Wejście do muzeum (wiek: 12, EOG: NIE). Liczba osób w srodku: 3/3.
+[15:01][ZWIEDZAJACY ][PID 176627] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:01][KASJER      ][PID 176150] Wydano bilet dla PID: 176628 (kwota: 32 PLN, liczba osób: 1).
+[15:01][ZWIEDZAJACY ][PID 176628] Wejście do muzeum (wiek: 89, EOG: NIE). Liczba osób w srodku: 3/3.
+[15:29][ZWIEDZAJACY ][PID 176628] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:29][KASJER      ][PID 176150] Wydano bilet dla PID: 176629 (kwota: 22 PLN, liczba osób: 1).
+[15:29][ZWIEDZAJACY ][PID 176629] Wejście do muzeum (wiek: 68, EOG: TAK). Liczba osób w srodku: 3/3.
+[15:52][ZWIEDZAJACY ][PID 176626] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:52][KASJER      ][PID 176150] Wydano bilet dla PID: 176630 (kwota: 22 PLN, liczba osób: 1).
+[15:52][ZWIEDZAJACY ][PID 176630] Wejście do muzeum (wiek: 41, EOG: TAK). Liczba osób w srodku: 3/3.
+[15:54][ZWIEDZAJACY ][PID 176625] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:54][KASJER      ][PID 176150] Wydano bilet dla PID: 176631 (kwota: 32 PLN, liczba osób: 1).
+[15:54][ZWIEDZAJACY ][PID 176631] Wejście do muzeum (wiek: 81, EOG: NIE). Liczba osób w srodku: 3/3.
+[17:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[17:30][ZWIEDZAJACY ][PID 176630] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:30][ZWIEDZAJACY ][PID 176632] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176631] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[17:30][ZWIEDZAJACY ][PID 176633] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176629] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[17:30][ZWIEDZAJACY ][PID 176634] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176636] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176635] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176637] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176638] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176639] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176640] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176641] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176642] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176643] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176646] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176645] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176644] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176647] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176648] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176649] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176650] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176651] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176652] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176654] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176653] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176655] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176656] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176657] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176658] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176659] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176660] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176661] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176664] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176662] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176665] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176663] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176666] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176667] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176668] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176671] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176670] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176669] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176672] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176673] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176677] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176676] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176678] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176679] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176680] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176681] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176682] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176684] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176685] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176683] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176687] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176686] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176689] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176688] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176691] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176690] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176692] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176694] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176695] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176693] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176696] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176697] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176699] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176698] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176701] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176700] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176702] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176703] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176704] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176705] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176706] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176707] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176709] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176708] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176710] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176711] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176712] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176713] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176714] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176715] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176716] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176717] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176718] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176719] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176720] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176721] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176724] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176722] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176723] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176727] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176728] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176729] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176730] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176731] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176732] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176733] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176736] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176734] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176735] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176737] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176738] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176740] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176739] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176742] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176741] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176743] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176745] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176744] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176746] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176748] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176747] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176749] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176750] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176751] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176752] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176755] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176753] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176754] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176757] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176756] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176759] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176760] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176758] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176761] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176762] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176763] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176764] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176765] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176766] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176767] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176768] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176769] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176770] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176771] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176772] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176773] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 176774] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[18:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 04.05.2026 (dzien tyg: 1).
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:01][KASJER      ][PID 176150] Wydano bilet dla PID: 176994 (kwota: 32 PLN, liczba osób: 1).
+[09:01][ZWIEDZAJACY ][PID 176994] Wejście do muzeum (wiek: 53, EOG: NIE). Liczba osób w srodku: 1/3.
+[09:05][KASJER      ][PID 176150] Wydano bilet dla PID: 176995 (kwota: 32 PLN, liczba osób: 1).
+[09:05][ZWIEDZAJACY ][PID 176995] Wejście do muzeum (wiek: 53, EOG: NIE). Liczba osób w srodku: 2/3.
+[09:07][KASJER      ][PID 176150] Wydano bilet dla PID: 176996 (kwota: 0 PLN, liczba osób: 1).
+[09:07][ZWIEDZAJACY ][PID 176996] Wejście do muzeum (wiek: 11, EOG: TAK). Liczba osób w srodku: 3/3.
+[09:33][ZWIEDZAJACY ][PID 176994] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[09:33][KASJER      ][PID 176150] Wydano bilet dla PID: 176997 (kwota: 22 PLN, liczba osób: 1).
+[09:33][ZWIEDZAJACY ][PID 176997] Wejście do muzeum (wiek: 44, EOG: TAK). Liczba osób w srodku: 3/3.
+[15:20][ZWIEDZAJACY ][PID 176996] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:20][KASJER      ][PID 176150] Wydano bilet dla PID: 176998 (kwota: 22 PLN, liczba osób: 1).
+[15:20][ZWIEDZAJACY ][PID 176998] Wejście do muzeum (wiek: 44, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:03][ZWIEDZAJACY ][PID 176998] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:03][KASJER      ][PID 176150] Wydano bilet dla PID: 176999 (kwota: 0 PLN, liczba osób: 1).
+[16:03][ZWIEDZAJACY ][PID 176999] Wejście do muzeum (wiek: 11, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:54][ZWIEDZAJACY ][PID 176995] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:54][KASJER      ][PID 176150] Wydano bilet dla PID: 177000 (kwota: 22 PLN, liczba osób: 1).
+[16:54][ZWIEDZAJACY ][PID 177000] Wejście do muzeum (wiek: 64, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:03][ZWIEDZAJACY ][PID 176999] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:03][KASJER      ][PID 176150] Wydano bilet dla PID: 177002 (kwota: 22 PLN, liczba osób: 1).
+[17:03][ZWIEDZAJACY ][PID 177002] Wejście do muzeum (wiek: 39, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:13][ZWIEDZAJACY ][PID 177000] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:13][KASJER      ][PID 176150] Wydano bilet dla PID: 177003 (kwota: 22 PLN, liczba osób: 1).
+[17:13][ZWIEDZAJACY ][PID 177003] Wejście do muzeum (wiek: 90, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[17:30][ZWIEDZAJACY ][PID 176997] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:30][ZWIEDZAJACY ][PID 177004] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177007] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177010] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177011] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177012] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177013] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177014] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177015] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177017] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177018] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177019] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177020] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177021] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177022] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177023] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177024] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177025] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177003] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[17:30][ZWIEDZAJACY ][PID 177026] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177002] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[17:30][ZWIEDZAJACY ][PID 177029] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177028] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177027] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177031] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177032] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177030] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177033] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177034] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177035] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177036] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177037] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177038] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177039] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177040] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177041] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177043] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177042] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177046] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177047] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177052] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177053] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177054] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177055] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177056] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177057] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177058] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177060] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177059] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177061] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177062] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177077] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177075] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177092] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177100] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177118] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177099] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177121] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177119] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177120] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177126] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177127] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177128] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177133] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177134] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177132] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177135] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177136] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177137] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177138] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177139] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177141] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177140] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177142] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177143] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177162] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177148] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177163] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177165] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177171] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177187] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177190] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177192] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177227] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177229] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177250] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177253] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177232] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177255] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177258] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177262] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177265] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177267] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177260] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177270] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177268] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177272] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177273] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177275] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177276] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177280] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177281] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177283] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177285] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177287] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177290] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177291] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177296] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177299] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177295] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177300] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177302] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177306] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177307] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177311] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177312] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177316] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177318] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177322] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177320] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177325] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177329] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177327] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177331] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177333] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177340] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177337] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177342] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177344] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177347] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177348] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177352] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177353] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177354] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177355] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177350] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177356] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[18:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 05.05.2026 (dzien tyg: 2).
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 06.05.2026 (dzien tyg: 3).
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:03][KASJER      ][PID 176150] Wydano bilet dla PID: 177635 (kwota: 32 PLN, liczba osób: 1).
+[09:03][ZWIEDZAJACY ][PID 177635] Wejście do muzeum (wiek: 47, EOG: NIE). Liczba osób w srodku: 1/3.
+[09:07][KASJER      ][PID 176150] Wydano bilet dla PID: 177636 (kwota: 0 PLN, liczba osób: 1).
+[09:07][ZWIEDZAJACY ][PID 177636] Wejście do muzeum (wiek: 25, EOG: TAK). Liczba osób w srodku: 2/3.
+[09:12][KASJER      ][PID 176150] Wydano bilet dla PID: 177637 (kwota: 32 PLN, liczba osób: 1).
+[09:12][ZWIEDZAJACY ][PID 177637] Wejście do muzeum (wiek: 86, EOG: NIE). Liczba osób w srodku: 3/3.
+[11:38][ZWIEDZAJACY ][PID 177636] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[11:38][KASJER      ][PID 176150] Wydano bilet dla PID: 177638 (kwota: 32 PLN, liczba osób: 1).
+[11:38][ZWIEDZAJACY ][PID 177638] Wejście do muzeum (wiek: 86, EOG: NIE). Liczba osób w srodku: 3/3.
+[12:02][ZWIEDZAJACY ][PID 177637] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[12:02][KASJER      ][PID 176150] Wydano bilet dla PID: 177639 (kwota: 0 PLN, liczba osób: 1).
+[12:02][ZWIEDZAJACY ][PID 177639] Wejście do muzeum (wiek: 25, EOG: TAK). Liczba osób w srodku: 3/3.
+[13:33][ZWIEDZAJACY ][PID 177635] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[13:33][KASJER      ][PID 176150] Wydano bilet dla PID: 177640 (kwota: 32 PLN, liczba osób: 1).
+[13:33][ZWIEDZAJACY ][PID 177640] Wejście do muzeum (wiek: 39, EOG: NIE). Liczba osób w srodku: 3/3.
+[15:08][ZWIEDZAJACY ][PID 177639] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:08][KASJER      ][PID 176150] Wydano bilet dla PID: 177641 (kwota: 22 PLN, liczba osób: 1).
+[15:08][ZWIEDZAJACY ][PID 177641] Wejście do muzeum (wiek: 29, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:47][ZWIEDZAJACY ][PID 177641] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:47][KASJER      ][PID 176150] Wydano bilet dla PID: 177642 (kwota: 22 PLN, liczba osób: 1).
+[16:47][ZWIEDZAJACY ][PID 177642] Wejście do muzeum (wiek: 98, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:32][ZWIEDZAJACY ][PID 177640] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:32][KASJER      ][PID 176150] Wydano bilet dla PID: 177643 (kwota: 22 PLN, liczba osób: 1).
+[17:32][ZWIEDZAJACY ][PID 177643] Wejście do muzeum (wiek: 95, EOG: TAK). Liczba osób w srodku: 3/3.
+[19:52][ZWIEDZAJACY ][PID 177638] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[19:52][KASJER      ][PID 176150] Wydano bilet dla PID: 177644 (kwota: 32 PLN, liczba osób: 1).
+[19:52][ZWIEDZAJACY ][PID 177644] Wejście do muzeum (wiek: 100, EOG: NIE). Liczba osób w srodku: 3/3.
+[20:14][ZWIEDZAJACY ][PID 177642] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[20:14][KASJER      ][PID 176150] Wydano bilet dla PID: 177645 (kwota: 22 PLN, liczba osób: 1).
+[20:14][ZWIEDZAJACY ][PID 177645] Wejście do muzeum (wiek: 98, EOG: TAK). Liczba osób w srodku: 3/3.
+[20:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[20:30][ZWIEDZAJACY ][PID 177643] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[20:30][ZWIEDZAJACY ][PID 177646] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177647] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177648] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177649] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177650] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177651] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177652] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177653] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177645] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[20:30][ZWIEDZAJACY ][PID 177644] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[20:30][ZWIEDZAJACY ][PID 177655] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177654] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177657] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177658] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177656] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177660] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177662] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177659] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177663] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177664] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177661] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177666] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177668] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177667] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177665] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177669] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177671] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177670] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177672] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177677] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177678] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177681] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177682] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177684] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177683] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177685] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177688] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177689] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177687] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177691] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177690] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177692] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177693] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177694] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177695] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177696] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177697] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177698] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177700] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177701] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177702] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177705] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177704] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177707] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177709] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177712] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177714] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177715] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177711] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177716] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177717] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177720] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177719] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177718] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177721] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177722] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177724] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177726] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177725] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177727] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177728] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177729] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177730] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177731] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177732] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177733] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177734] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177735] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177736] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177737] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177739] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177738] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177740] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177741] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177742] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177743] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177744] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177745] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177746] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177747] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177749] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177748] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177750] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177752] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177751] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177754] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177753] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177755] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177756] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177757] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177758] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177759] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177760] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177761] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177763] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177764] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177765] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177767] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177766] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177768] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177769] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177771] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177774] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177773] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177775] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177776] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177777] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177778] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177779] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177783] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177781] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177784] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177786] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177787] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177788] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177789] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177790] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177791] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177792] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177793] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177794] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177795] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177796] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177798] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177797] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177799] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177800] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177802] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177801] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177804] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177803] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177805] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177806] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177807] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177808] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177810] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177809] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177811] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177812] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177813] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177814] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177815] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177816] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177817] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177818] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177819] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177820] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177821] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177822] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177823] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177825] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177824] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177826] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177827] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177829] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177831] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177832] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177835] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177836] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177838] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177840] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177843] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177844] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177846] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177847] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177842] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177851] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177849] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177853] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177854] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177855] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177857] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177859] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177860] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177861] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 177863] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[21:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 07.05.2026 (dzien tyg: 4).
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:00][KASJER      ][PID 176150] Wydano bilet dla PID: 177911 (kwota: 32 PLN, liczba osób: 1).
+[09:00][ZWIEDZAJACY ][PID 177911] Wejście do muzeum (wiek: 18, EOG: NIE). Liczba osób w srodku: 1/3.
+[09:05][KASJER      ][PID 176150] Wydano bilet dla PID: 177912 (kwota: 32 PLN, liczba osób: 1).
+[09:05][ZWIEDZAJACY ][PID 177912] Wejście do muzeum (wiek: 53, EOG: NIE). Liczba osób w srodku: 2/3.
+[09:08][KASJER      ][PID 176150] Wydano bilet dla PID: 177913 (kwota: 32 PLN, liczba osób: 1).
+[09:08][ZWIEDZAJACY ][PID 177913] Wejście do muzeum (wiek: 36, EOG: NIE). Liczba osób w srodku: 3/3.
+[10:14][ZWIEDZAJACY ][PID 177911] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[10:14][KASJER      ][PID 176150] Wydano bilet dla PID: 177914 (kwota: 22 PLN, liczba osób: 1).
+[10:14][ZWIEDZAJACY ][PID 177914] Wejście do muzeum (wiek: 65, EOG: TAK). Liczba osób w srodku: 3/3.
+[13:00][ZWIEDZAJACY ][PID 177912] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[13:00][KASJER      ][PID 176150] Wydano bilet dla PID: 177915 (kwota: 22 PLN, liczba osób: 1).
+[13:00][ZWIEDZAJACY ][PID 177915] Wejście do muzeum (wiek: 91, EOG: TAK). Liczba osób w srodku: 3/3.
+[15:02][ZWIEDZAJACY ][PID 177914] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:02][KASJER      ][PID 176150] Wydano bilet dla PID: 177916 (kwota: 32 PLN, liczba osób: 1).
+[15:02][ZWIEDZAJACY ][PID 177916] Wejście do muzeum (wiek: 72, EOG: NIE). Liczba osób w srodku: 3/3.
+[15:33][ZWIEDZAJACY ][PID 177913] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:33][KASJER      ][PID 176150] Wydano bilet dla PID: 177917 (kwota: 32 PLN, liczba osób: 1).
+[15:33][ZWIEDZAJACY ][PID 177917] Wejście do muzeum (wiek: 92, EOG: NIE). Liczba osób w srodku: 3/3.
+[16:24][ZWIEDZAJACY ][PID 177915] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:24][KASJER      ][PID 176150] Wydano bilet dla PID: 177918 (kwota: 22 PLN, liczba osób: 1).
+[16:24][ZWIEDZAJACY ][PID 177918] Wejście do muzeum (wiek: 52, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:38][ZWIEDZAJACY ][PID 177918] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:38][KASJER      ][PID 176150] Wydano bilet dla PID: 177919 (kwota: 22 PLN, liczba osób: 1).
+[16:38][ZWIEDZAJACY ][PID 177919] Wejście do muzeum (wiek: 52, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:52][ZWIEDZAJACY ][PID 177919] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:52][KASJER      ][PID 176150] Wydano bilet dla PID: 177920 (kwota: 22 PLN, liczba osób: 1).
+[16:52][ZWIEDZAJACY ][PID 177920] Wejście do muzeum (wiek: 46, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:28][ZWIEDZAJACY ][PID 177917] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:28][KASJER      ][PID 176150] Wydano bilet dla PID: 177921 (kwota: 22 PLN, liczba osób: 1).
+[17:28][ZWIEDZAJACY ][PID 177921] Wejście do muzeum (wiek: 59, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[17:30][ZWIEDZAJACY ][PID 177916] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:30][ZWIEDZAJACY ][PID 177922] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177923] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177924] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177925] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177926] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177921] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[17:30][ZWIEDZAJACY ][PID 177928] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177927] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177929] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177931] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177930] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177932] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177933] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177934] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177935] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177936] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177940] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177939] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177941] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177942] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177943] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177944] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177945] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177946] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177948] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177947] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177949] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177951] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177952] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177950] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177953] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177954] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177955] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177956] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177957] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177920] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[17:30][ZWIEDZAJACY ][PID 177958] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177959] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177961] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177962] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177960] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177963] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177964] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177965] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177966] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177967] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177968] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177969] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177970] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177971] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177974] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177973] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177975] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177976] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177977] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177978] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177980] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177979] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177981] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177982] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177983] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177985] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177984] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177986] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177987] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177988] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177989] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177990] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177991] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177992] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177993] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177995] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177996] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177997] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177998] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 177999] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178001] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178005] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178006] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178003] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178011] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178007] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178009] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178012] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178014] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178016] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178015] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178017] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178018] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178019] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178020] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178022] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178021] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178023] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178024] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178025] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178026] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178027] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178030] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178031] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178032] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178033] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178028] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178034] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178036] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178037] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178039] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178035] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178038] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178040] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178041] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178042] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178043] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178044] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178045] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178057] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178058] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178046] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178059] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178060] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178062] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178061] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178063] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178064] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178066] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178065] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178067] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178068] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178069] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178071] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178072] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178073] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178074] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178076] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178078] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178079] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178080] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178082] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178084] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[18:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 08.05.2026 (dzien tyg: 5).
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:00][KASJER      ][PID 176150] Wydano bilet dla PID: 178125 (kwota: 22 PLN, liczba osób: 1).
+[09:00][ZWIEDZAJACY ][PID 178125] Wejście do muzeum (wiek: 47, EOG: TAK). Liczba osób w srodku: 1/3.
+[09:03][KASJER      ][PID 176150] Wydano bilet dla PID: 178126 (kwota: 32 PLN, liczba osób: 1).
+[09:03][ZWIEDZAJACY ][PID 178126] Wejście do muzeum (wiek: 39, EOG: NIE). Liczba osób w srodku: 2/3.
+[09:05][KASJER      ][PID 176150] Wydano bilet dla PID: 178127 (kwota: 32 PLN, liczba osób: 1).
+[09:05][ZWIEDZAJACY ][PID 178127] Wejście do muzeum (wiek: 39, EOG: NIE). Liczba osób w srodku: 3/3.
+[11:20][ZWIEDZAJACY ][PID 178126] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[11:20][KASJER      ][PID 176150] Wydano bilet dla PID: 178128 (kwota: 22 PLN, liczba osób: 1).
+[11:20][ZWIEDZAJACY ][PID 178128] Wejście do muzeum (wiek: 36, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:24][ZWIEDZAJACY ][PID 178127] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:24][KASJER      ][PID 176150] Wydano bilet dla PID: 178129 (kwota: 22 PLN, liczba osób: 1).
+[16:24][ZWIEDZAJACY ][PID 178129] Wejście do muzeum (wiek: 36, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:52][ZWIEDZAJACY ][PID 178128] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:52][KASJER      ][PID 176150] Wydano bilet dla PID: 178130 (kwota: 22 PLN, liczba osób: 1).
+[16:52][ZWIEDZAJACY ][PID 178130] Wejście do muzeum (wiek: 36, EOG: TAK). Liczba osób w srodku: 3/3.
+[16:58][ZWIEDZAJACY ][PID 178125] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:58][KASJER      ][PID 176150] Wydano bilet dla PID: 178131 (kwota: 22 PLN, liczba osób: 1).
+[16:58][ZWIEDZAJACY ][PID 178131] Wejście do muzeum (wiek: 36, EOG: TAK). Liczba osób w srodku: 3/3.
+[18:38][ZWIEDZAJACY ][PID 178130] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[18:38][KASJER      ][PID 176150] Wydano bilet dla PID: 178132 (kwota: 32 PLN, liczba osób: 1).
+[18:38][ZWIEDZAJACY ][PID 178132] Wejście do muzeum (wiek: 27, EOG: NIE). Liczba osób w srodku: 3/3.
+[19:17][ZWIEDZAJACY ][PID 178129] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[19:17][KASJER      ][PID 176150] Wydano bilet dla PID: 178133 (kwota: 32 PLN, liczba osób: 1).
+[19:17][ZWIEDZAJACY ][PID 178133] Wejście do muzeum (wiek: 27, EOG: NIE). Liczba osób w srodku: 3/3.
+[19:18][ZWIEDZAJACY ][PID 178132] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[19:18][KASJER      ][PID 176150] Wydano bilet dla PID: 178134 (kwota: 22 PLN, liczba osób: 1).
+[19:18][ZWIEDZAJACY ][PID 178134] Wejście do muzeum (wiek: 41, EOG: TAK). Liczba osób w srodku: 3/3.
+[19:56][ZWIEDZAJACY ][PID 178131] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[19:56][KASJER      ][PID 176150] Wydano bilet dla PID: 178135 (kwota: 32 PLN, liczba osób: 1).
+[19:56][ZWIEDZAJACY ][PID 178135] Wejście do muzeum (wiek: 62, EOG: NIE). Liczba osób w srodku: 3/3.
+[20:17][ZWIEDZAJACY ][PID 178133] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[20:17][KASJER      ][PID 176150] Wydano bilet dla PID: 178136 (kwota: 0 PLN, liczba osób: 1).
+[20:17][ZWIEDZAJACY ][PID 178136] Wejście do muzeum (wiek: 21, EOG: TAK). Liczba osób w srodku: 3/3.
+[20:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[20:30][ZWIEDZAJACY ][PID 178135] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[20:30][ZWIEDZAJACY ][PID 178137] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178138] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178139] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178140] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178141] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178142] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178143] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178144] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178145] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178146] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178147] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178148] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178150] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178152] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178154] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178155] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178156] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178157] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178158] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178159] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178136] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[20:30][ZWIEDZAJACY ][PID 178160] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178161] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178162] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178163] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178164] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178165] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178166] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178167] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178168] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178169] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178170] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178171] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178173] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178172] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178174] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178176] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178175] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178179] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178177] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178180] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178181] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178182] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178183] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178185] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178184] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178186] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178187] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178188] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178189] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178190] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178191] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178192] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178193] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178194] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178195] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178134] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[20:30][ZWIEDZAJACY ][PID 178196] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178199] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178198] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178200] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178201] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178197] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178203] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178202] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178204] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178205] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178206] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178210] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178213] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178212] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178214] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178216] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178215] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178217] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178218] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178219] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178224] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178221] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178223] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178225] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178226] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178227] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178228] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178229] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178234] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178235] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178236] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178237] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178238] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178239] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178240] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178241] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178242] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178243] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178244] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178245] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178246] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178247] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178248] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178249] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178250] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178251] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178252] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178253] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178254] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178255] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178256] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178257] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178258] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178259] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178260] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178261] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178264] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178263] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178267] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178265] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178262] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178269] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178268] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178270] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178272] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178273] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178274] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178276] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178275] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178283] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178282] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178281] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178284] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178285] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178291] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178292] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178293] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178294] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178286] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178295] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178296] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178297] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178298] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178299] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178300] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178301] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178302] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178303] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178304] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178306] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178305] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178307] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178308] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178309] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178310] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178311] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178312] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178313] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178316] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178319] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178320] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178321] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178322] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178323] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178324] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178326] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178328] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178329] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178330] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178331] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178332] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178333] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178334] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178335] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178337] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178342] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178343] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178336] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178344] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178345] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178346] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178347] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178350] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178351] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178352] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178353] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178354] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178355] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178356] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178357] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178359] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178360] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178358] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[20:30][ZWIEDZAJACY ][PID 178361] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[21:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 09.05.2026 (dzien tyg: 6).
+[09:00][DYREKTOR    ][PID 176149] Otwieramy muzeum dla zwiedzajacych!
+[09:02][KASJER      ][PID 176150] Wydano bilet dla PID: 178390 (kwota: 32 PLN, liczba osób: 1).
+[09:02][ZWIEDZAJACY ][PID 178390] Wejście do muzeum (wiek: 28, EOG: NIE). Liczba osób w srodku: 1/3.
+[09:04][KASJER      ][PID 176150] Wydano bilet dla PID: 178391 (kwota: 32 PLN, liczba osób: 1).
+[09:04][ZWIEDZAJACY ][PID 178391] Wejście do muzeum (wiek: 28, EOG: NIE). Liczba osób w srodku: 2/3.
+[09:09][KASJER      ][PID 176150] Odrzucenie w kasie dla PID: 178392 (powod: 2).
+[09:09][ZWIEDZAJACY ][PID 178392] Odejscie od kasy bez biletu (wiek: 17, powod: 2).
+[09:12][KASJER      ][PID 176150] Wydano bilet dla PID: 178393 (kwota: 22 PLN, liczba osób: 1).
+[09:12][ZWIEDZAJACY ][PID 178393] Wejście do muzeum (wiek: 40, EOG: TAK). Liczba osób w srodku: 3/3.
+[11:44][ZWIEDZAJACY ][PID 178390] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[11:44][KASJER      ][PID 176150] Wydano bilet dla PID: 178394 (kwota: 22 PLN, liczba osób: 1).
+[11:44][ZWIEDZAJACY ][PID 178394] Wejście do muzeum (wiek: 40, EOG: TAK). Liczba osób w srodku: 3/3.
+[14:43][ZWIEDZAJACY ][PID 178394] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[14:43][KASJER      ][PID 176150] Odrzucenie w kasie dla PID: 178395 (powod: 2).
+[14:43][ZWIEDZAJACY ][PID 178395] Odejscie od kasy bez biletu (wiek: 17, powod: 2).
+[14:43][KASJER      ][PID 176150] Wydano bilet dla PID: 178396 (kwota: 32 PLN, liczba osób: 1).
+[14:43][ZWIEDZAJACY ][PID 178396] Wejście do muzeum (wiek: 84, EOG: NIE). Liczba osób w srodku: 3/3.
+[15:57][ZWIEDZAJACY ][PID 178393] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[15:57][KASJER      ][PID 176150] Wydano bilet dla PID: 178401 (kwota: 32 PLN, liczba osób: 1).
+[15:57][ZWIEDZAJACY ][PID 178401] Wejście do muzeum (wiek: 22, EOG: NIE). Liczba osób w srodku: 3/3.
+[16:28][ZWIEDZAJACY ][PID 178391] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:28][KASJER      ][PID 176150] Wydano bilet dla PID: 178402 (kwota: 32 PLN, liczba osób: 1).
+[16:28][ZWIEDZAJACY ][PID 178402] Wejście do muzeum (wiek: 48, EOG: NIE). Liczba osób w srodku: 3/3.
+[16:35][ZWIEDZAJACY ][PID 178396] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[16:35][KASJER      ][PID 176150] Wydano bilet dla PID: 178403 (kwota: 22 PLN, liczba osób: 1).
+[16:35][ZWIEDZAJACY ][PID 178403] Wejście do muzeum (wiek: 49, EOG: TAK). Liczba osób w srodku: 3/3.
+[17:30][DYREKTOR    ][PID 176149] 30 minut do zamkniecia - opuszczanie sal.
+[17:30][ZWIEDZAJACY ][PID 178401] Opuszczanie muzeum. Liczba osob w srodku: 2/3.
+[17:30][ZWIEDZAJACY ][PID 178404] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178405] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178406] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178407] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178408] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178402] Opuszczanie muzeum. Liczba osob w srodku: 1/3.
+[17:30][ZWIEDZAJACY ][PID 178409] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178410] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178411] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178413] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178414] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178412] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178415] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178416] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178418] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178419] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178420] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178421] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178422] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178427] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178432] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178433] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178434] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178440] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178436] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178441] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178443] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178444] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178455] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178457] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178458] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178456] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178459] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178460] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178462] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178464] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178465] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178466] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178468] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178467] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178471] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178475] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178476] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178477] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178478] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178479] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178480] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178481] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178483] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178484] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178485] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178487] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178403] Opuszczanie muzeum. Liczba osob w srodku: 0/3.
+[17:30][ZWIEDZAJACY ][PID 178489] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178490] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178493] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178494] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178495] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178496] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178497] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178498] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178499] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178502] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178504] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178505] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178506] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178486] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178508] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178509] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178510] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178507] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178511] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178512] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178514] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178513] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178515] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178516] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178517] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178521] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178522] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178518] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178524] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178525] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178526] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178527] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178528] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178529] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178530] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178535] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178536] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178537] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178538] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178539] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178540] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178541] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178543] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178544] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178545] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178548] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178549] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178546] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178550] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178551] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178547] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178552] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178558] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178553] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178559] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178560] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178561] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178562] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178563] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178564] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178566] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178565] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178567] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178568] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178572] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178571] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178577] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178578] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178579] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178580] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178581] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178582] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178583] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178584] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178585] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178586] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178587] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178589] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178590] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178591] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178592] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[17:30][ZWIEDZAJACY ][PID 178588] Zamknięto muzeum podczas czekania w kolejce przed kasa.
+[18:00][DYREKTOR    ][PID 176149] Koniec godzin otwarcia - zamknięcie muzeum.
+[00:00][DYREKTOR    ][PID 176149] Nowy dzien: 10.05.2026 (dzien tyg: 0).
+[02:52][DYREKTOR    ][PID 176149] Zamykanie symulacji i sprzatanie zasobow IPC...
+[02:52][KASJER      ][PID 176150] Zamkniecie kasy.

@@ -192,3 +192,39 @@ int semafor_v(SemIndex nr_semafora) {
     }
     return 0;
 }
+
+int semafor_p_ile(SemIndex nr_semafora, int ile) {
+    if (ile <= 0) {
+        return 0;
+    }
+    struct sembuf operacja;
+    operacja.sem_num = nr_semafora;
+    operacja.sem_op  = (short)(-ile);
+    operacja.sem_flg = 0;
+
+    while (semop(id_sem, &operacja, 1) == -1) {
+        if (errno == EINTR) {
+            continue;
+        }
+        return -1;
+    }
+    return 0;
+}
+
+int semafor_v_ile(SemIndex nr_semafora, int ile) {
+    if (ile <= 0) {
+        return 0;
+    }
+    struct sembuf operacja;
+    operacja.sem_num = nr_semafora;
+    operacja.sem_op  = (short)ile;
+    operacja.sem_flg = 0;
+
+    while (semop(id_sem, &operacja, 1) == -1) {
+        if (errno == EINTR) {
+            continue;
+        }
+        return -1;
+    }
+    return 0;
+}
