@@ -7,6 +7,7 @@
 #include <stdbool.h>
 #include <unistd.h>
 #include <time.h>
+#include <string.h>
 #include <errno.h>
 #include <sys/msg.h>
 
@@ -36,6 +37,19 @@ static bool czy_bagaz(const KomunikatKontrola *req) {
     return (req->bagaz_dlugosc_cm   <= BAGAZ_MAX_DLUGOSC_CM) &&
            (req->bagaz_szerokosc_cm <= BAGAZ_MAX_SZEROKOSC_CM) &&
            (req->bagaz_wysokosc_cm  <= BAGAZ_MAX_WYSOKOSC_CM);
+}
+
+static void formatuj_bagaz(const KomunikatKontrola *req, char *buf, size_t size) {
+    if (req->bagaz_dlugosc_cm == 0 &&
+        req->bagaz_szerokosc_cm == 0 &&
+        req->bagaz_wysokosc_cm == 0) {
+        snprintf(buf, size, "brak");
+    } else {
+        snprintf(buf, size, "%dx%dx%d",
+                 req->bagaz_dlugosc_cm,
+                 req->bagaz_szerokosc_cm,
+                 req->bagaz_wysokosc_cm);
+    }
 }
 
 static void wyslij_odpowiedz(int kolejka_kontroli, KomunikatKontrola *msg) {
@@ -171,11 +185,24 @@ static void przydziel_bramki(StanMuzeumSHM *shm, int kolejka_kontroli) {
             przygotuj_wejscie(shm, 0, bramka_0, &odp, &na_bramce);
             semafor_v(SEM_MUTEX_SHM);
 
-            log_zdarzenie("Bramka %d <- PID %d (plec: %s, osob: %d, bagaz: %dx%dx%d, wynik: %s, stan: %d/%d, pominietych: %d).",
-                          bramka_0, (int)odp.pid_zwiedzajacego, nazwa_plci(odp.plec),
-                          odp.liczba_osob, odp.bagaz_dlugosc_cm, odp.bagaz_szerokosc_cm, odp.bagaz_wysokosc_cm,
-                          odp.czy_zaakceptowano ? "OK" : "ZA DUZY BAGAZ",
-                          na_bramce, MAX_OSOB_NA_BRAMCE, przep);
+            char bagaz_txt[48];
+            formatuj_bagaz(&odp, bagaz_txt, sizeof(bagaz_txt));
+
+            if (przep > 0) {
+                log_zdarzenie("Bramka %d [%d/%d] <- PID %d | %s, %d os. | bagaz: %s | %s (pominiety: %dx)",
+                              bramka_0, na_bramce, MAX_OSOB_NA_BRAMCE,
+                              (int)odp.pid_zwiedzajacego, nazwa_plci(odp.plec),
+                              odp.liczba_osob, bagaz_txt,
+                              odp.czy_zaakceptowano ? "OK" : "ZA DUZY BAGAZ",
+                              przep);
+            } else {
+                log_zdarzenie("Bramka %d [%d/%d] <- PID %d | %s, %d os. | bagaz: %s | %s",
+                              bramka_0, na_bramce, MAX_OSOB_NA_BRAMCE,
+                              (int)odp.pid_zwiedzajacego, nazwa_plci(odp.plec),
+                              odp.liczba_osob, bagaz_txt,
+                              odp.czy_zaakceptowano ? "OK" : "ZA DUZY BAGAZ");
+            }
+            
             wyslij_odpowiedz(kolejka_kontroli, &odp);
             continue;
         }
@@ -190,7 +217,7 @@ static void przydziel_bramki(StanMuzeumSHM *shm, int kolejka_kontroli) {
             semafor_v(SEM_MUTEX_SHM);
 
             if (zaloguj) {
-                log_zdarzenie("Limit %d przepuszczen dla PID %d (plec: %s, osob: %d) - bramki oprozniaja sie.",
+                log_zdarzenie("Limit przepuszczen (%d) dla PID %d (%s, %d os.) - oprozniam bramki.",
                               MAX_PRZEPUSZCZEN_W_KOLEJCE, (int)pid_czek, nazwa_plci(plec_czek), ile_osob);
             }
             return;
@@ -223,11 +250,16 @@ static void przydziel_bramki(StanMuzeumSHM *shm, int kolejka_kontroli) {
         przygotuj_wejscie(shm, wybrany, wybrana_bramka, &odp, &na_bramce);
         semafor_v(SEM_MUTEX_SHM);
 
-        log_zdarzenie("Bramka %d <- PID %d [PRZEPUSZCZENIE] (plec: %s, osob: %d, bagaz: %dx%dx%d, wynik: %s, stan: %d/%d, czolo: %d/%d).",
-                      wybrana_bramka, (int)odp.pid_zwiedzajacego, nazwa_plci(odp.plec),
-                      odp.liczba_osob, odp.bagaz_dlugosc_cm, odp.bagaz_szerokosc_cm, odp.bagaz_wysokosc_cm,
+        char bagaz_txt[48];
+        formatuj_bagaz(&odp, bagaz_txt, sizeof(bagaz_txt));
+
+        log_zdarzenie("Bramka %d [%d/%d] <- PID %d | %s, %d os. | bagaz: %s | %s | PRZEP. %d/%d",
+                      wybrana_bramka, na_bramce, MAX_OSOB_NA_BRAMCE,
+                      (int)odp.pid_zwiedzajacego, nazwa_plci(odp.plec),
+                      odp.liczba_osob, bagaz_txt,
                       odp.czy_zaakceptowano ? "OK" : "ZA DUZY BAGAZ",
-                      na_bramce, MAX_OSOB_NA_BRAMCE, licznik_czola, MAX_PRZEPUSZCZEN_W_KOLEJCE);
+                      licznik_czola, MAX_PRZEPUSZCZEN_W_KOLEJCE);
+        
         wyslij_odpowiedz(kolejka_kontroli, &odp);
     }
 }
@@ -275,9 +307,9 @@ static void zwolnij_bramke(StanMuzeumSHM *shm, const KomunikatKontrola *msg, int
     Plec plec_po = br->plec;
     semafor_v(SEM_MUTEX_SHM);
 
-    log_zdarzenie("Bramka %d zwolniona po kontroli PID %d (osob: %d, stan: %d/%d, plec: %s).",
-                  b, (int)msg->pid_zwiedzajacego, msg->liczba_osob,
-                  stan_po, MAX_OSOB_NA_BRAMCE, nazwa_plci(plec_po));
+    log_zdarzenie("Bramka %d [%d/%d, %s] -> PID %d (%d os.)",
+                  b, stan_po, MAX_OSOB_NA_BRAMCE, nazwa_plci(plec_po),
+                  (int)msg->pid_zwiedzajacego, msg->liczba_osob);
 
     przydziel_bramki(shm, kolejka_kontroli);
 }
@@ -298,7 +330,7 @@ int main(void) {
     StanMuzeumSHM *shm = ipc_pobierz_shm();
     int kolejka_kontroli = ipc_pobierz_kolejke_kontroli();
 
-    log_zdarzenie("Stanowiska kontroli otwarte (%d bramki po %d osoby, bagaz max %dx%dx%d cm, limit przep.: %d).",
+    log_zdarzenie("Kontrola otwarta: %d bramki x %d os., bagaz <= %dx%dx%d cm, limit przep.: %d.",
                   LICZBA_BRAMEK_KONTROLI, MAX_OSOB_NA_BRAMCE,
                   BAGAZ_MAX_DLUGOSC_CM, BAGAZ_MAX_SZEROKOSC_CM, BAGAZ_MAX_WYSOKOSC_CM,
                   MAX_PRZEPUSZCZEN_W_KOLEJCE);

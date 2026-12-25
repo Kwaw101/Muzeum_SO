@@ -202,9 +202,17 @@ int main(int argc, char* argv[]) {
     shm->status = MUZEUM_ZAMKNIETE;
     semafor_v(SEM_MUTEX_SHM);
 
-    if (pid_generator > 0)  kill(pid_generator, SIGTERM);
+    struct sigaction sa_dfl = {0};
+    sa_dfl.sa_handler = SIG_DFL;
+    sigaction(SIGCHLD, &sa_dfl, NULL);
+
+    if (pid_generator > 0) {
+        kill(pid_generator, SIGTERM);
+        waitpid(pid_generator, NULL, 0); // proces czeka aż wszyscy zwiedzający wyjdą
+    }
     if (pid_kasjer > 0)     kill(pid_kasjer, SIGTERM);
     if (pid_techniczny > 0) kill(pid_techniczny, SIGTERM);
+    while (wait(NULL) > 0) {}
 
     while (wait(NULL) > 0) {}
 

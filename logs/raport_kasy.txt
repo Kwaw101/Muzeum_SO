@@ -1,0 +1,18 @@
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 5
+Sprzedane bilety poza EOG: 11
+Wydane bilety darmowe: 2
+Zwrocone bilety za bagaz: 3
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 366
+Odrzuceni w kasie: 0
+
+[KASJER] 		Raport kasy:
+Sprzedane bilety EOG: 27
+Sprzedane bilety poza EOG: 19
+Wydane bilety darmowe: 10
+Zwrocone bilety za bagaz: 4
+Dostepne bilety z zwrotow: 0
+Utarg PLN: 1084
+Odrzuceni w kasie: 6
+

@@ -66,16 +66,20 @@ static void zakup(StanMuzeumSHM *shm, KomunikatKasa *msg) {
     if (shm->dostepne_bilety_z_zwrotow > 0)
         shm->dostepne_bilety_z_zwrotow--;
     
+    bool z_dzieckiem = (msg->liczba_osob == 2 && msg->pid_opiekuna == msg->pid_zwiedzajacego);
+    int platnych_osob = z_dzieckiem ? 1 : msg->liczba_osob;
+    if (z_dzieckiem) {
+        shm->wydane_bilety_darmowe += 1; // dziecko < 10 lat z rodzicem
+    }
     if (msg->czy_eog) {
         msg->przyznany_bilet = BILET_PLATNY_EOG;
-        msg->kwota_pln = msg->liczba_osob * CENA_BILETU_EOG_PLN;
-        shm->sprzedane_bilety_eog += msg->liczba_osob;
+        msg->kwota_pln = platnych_osob * CENA_BILETU_EOG_PLN;
+        shm->sprzedane_bilety_eog += platnych_osob;
     } else {
         msg->przyznany_bilet = BILET_PLATNY_POZA_EOG;
-        msg->kwota_pln = msg->liczba_osob * CENA_BILETU_POZA_EOG_PLN;
-        shm->sprzedane_bilety_poza_eog += msg->liczba_osob;
+        msg->kwota_pln = platnych_osob * CENA_BILETU_POZA_EOG_PLN;
+        shm->sprzedane_bilety_poza_eog += platnych_osob;
     }
-    
     shm->utarg_pln += msg->kwota_pln;
 }
 int main(void) {
